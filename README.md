@@ -9,11 +9,17 @@ The purpose of this portfolio is to demonstrate not only the successful completi
 
 Repository Structure :
 Each laboratory activity is documented in its own dedicated folder, containing the implementation code (Jupyter Notebooks), supporting screenshots and a specific README.md detailing the tasks, results and reflections for that session.
+
   Lab 01: Sentiment Analysis using Traditional ML
+  
   Lab 02: LLM in Everyday Life (To be updated)
+  
   Lab 03: Tiny Transformer (To be updated)
+  
   Lab 04: Fine-Tuning (To be updated)
+  
   Lab 05: RAG Pipeline (To be updated)
+  
   Lab 06: AI Agents (To be updated)
 
 Key Learning Outcomes :
