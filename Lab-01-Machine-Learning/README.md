@@ -22,8 +22,8 @@ Below is the evidence of the model's performance and frequent words:
 ![Word Frequency](screenshots/task3_word_frequency.png)
 
 **Model Evaluation (Logistic Regression vs SVM):**
-![Model Evaluation](screenshots/task7_evaluation_Confusion.png) 
-![Model Evaluation](screenshots/task7_evaluation_DataFrame.png) 
+![Model Evaluation](screenshots/task7_evaluation_confusion_matrix.png) 
+![Model Evaluation](screenshots/task7_evaluation_dataframe_table.png) 
 
 **Preprocessing Comparison:**
 ![Preprocessing](screenshots/task2_preprocessing.png)
