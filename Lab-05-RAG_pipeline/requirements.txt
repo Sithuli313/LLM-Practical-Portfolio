@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+langchain-ollama
+chromadb
+streamlit
+pymupdf
+sentence-transformers
+python-dotenv
