@@ -20,6 +20,7 @@ To use Large Language Models (LLMs) as a product-development partner to ideate, 
 ### LLM Brainstorming Session
 ![LLM Prompting](screenshots/llm_brainstorming1.png)
 ![LLM Prompting](screenshots/llm_brainstorming2.png)
+![LLM Prompting](screenshots/llm_followup.png)
 
 ### The Product Concept
 *(See the `group-activity/activity-outcomes.md` file for the full concept details)*
@@ -28,8 +29,7 @@ To use Large Language Models (LLMs) as a product-development partner to ideate, 
 - **Key Features:** Frictionless Brain Dump, Dynamic Scheduling, AI Focus Check-ins.
 
 ### Visual Prototype / Mock-up
-*(Replace the image link below with your actual mockup if you generate one)*
-![App Mockup](screenshots/studyflow_mockup.png)
+![App Mockup](prototype/studyflow_mockup.png)
 
 ## 5. Observations and Reflection
 - **Challenges:** Using an LLM as a partner is incredibly fast, but the initial outputs were very generic. I had to heavily guide the LLM with specific constraints (e.g., "focus on solving time blindness, not just making a to-do list") to get a truly innovative idea.
