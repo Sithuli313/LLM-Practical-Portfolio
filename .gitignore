@@ -1,0 +1,7 @@
+credentials.json
+*.db
+*.sqlite
+*.sqlite3
+.env
+__pycache__/
+.ipynb_checkpoints/
