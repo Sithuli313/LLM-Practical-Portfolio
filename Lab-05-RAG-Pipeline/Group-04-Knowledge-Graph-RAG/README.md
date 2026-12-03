@@ -49,7 +49,7 @@ except nx.NetworkXNoPath:
 ```
 
 ### Evidence of Implementation
-![Knowledge Graph Test](screenshots/kg_test.png)
+![...](Group-04-Knowledge-Graph-RAG/screenshots/kg_test.png)
 *Observation: The graph traversal successfully identified the multi-hop prerequisite chain that a standard vector search would miss.*
 
 ## 5. Evaluation Plan
