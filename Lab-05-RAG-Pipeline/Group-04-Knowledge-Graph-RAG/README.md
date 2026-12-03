@@ -49,8 +49,7 @@ except nx.NetworkXNoPath:
 ```
 
 ### Evidence of Implementation
-![](Group-04-Knowledge-Graph-RAG/screenshots/kg_test.png)
-*Observation: The graph traversal successfully identified the multi-hop prerequisite chain that a standard vector search would miss.*
+![](Lab-05-RAG-Pipeline/Group-04-Knowledge-Graph-RAG/screenshots/kg_test.png)
 
 ## 5. Evaluation Plan
 To prove that the Knowledge Graph RAG is better than the baseline Naive RAG, we will conduct the following evaluation:
