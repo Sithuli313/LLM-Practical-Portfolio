@@ -16,7 +16,7 @@ To design and implement a Retrieval-Augmented Generation (RAG) application that 
 ## 4. Results and Evidence
 
 ### RAG Pipeline Backend Test
-![RAG Query](screenshots/rag_query.png)
+![RAG Query](screenshots/rag_test.png)
 *Observation: The backend LangChain pipeline successfully retrieved the correct chunk regarding the Advanced Mathematics module (MA201.3) from the PDF and the LLM generated a concise answer based strictly on the retrieved context.*
 
 ### Architecture
