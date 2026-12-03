@@ -48,9 +48,7 @@ except nx.NetworkXNoPath:
     print("No path found.")
 ```
 
-### Evidence of Implementation
-![Knowledge Graph Test](https://github.com/ඔයාගේ_යුසර්නේම්/LLM-Practical-Portfolio/blob/main/Lab-05-RAG-Pipeline/Group-04-Knowledge-Graph-RAG/screenshots/kg_test.png?raw=true)
-
+![ ](Group-04-Knowledge-Graph-RAG/screenshots/kg_test.png)
 ## 5. Evaluation Plan
 To prove that the Knowledge Graph RAG is better than the baseline Naive RAG, we will conduct the following evaluation:
 
