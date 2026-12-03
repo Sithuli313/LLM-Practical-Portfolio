@@ -48,7 +48,6 @@ except nx.NetworkXNoPath:
     print("No path found.")
 ```
 
-![ ](Group-04-Knowledge-Graph-RAG/screenshots/kg_test.png)
 ## 5. Evaluation Plan
 To prove that the Knowledge Graph RAG is better than the baseline Naive RAG, we will conduct the following evaluation:
 
